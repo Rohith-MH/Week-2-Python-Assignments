@@ -1,0 +1,12 @@
+{
+    "course": "Python Programming",
+    "week": 2,
+    "topic": "Data Structures and File Handling",
+    "modules": [
+        "Lists",
+        "Dictionaries",
+        "CSV",
+        "JSON"
+    ],
+    "completed": true
+}
